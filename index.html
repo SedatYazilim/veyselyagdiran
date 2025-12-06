@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veysel Yağdıran - Developer Portföy</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Smooth scroll için CSS'te scroll-behavior: smooth; kullanıldı. -->
+</head>
+<body>
+
+    <!-- Sabit Menü (Sticky Navbar) -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#hero" class="logo">Veysel Yağdıran</a>
+            <nav>
+                <a href="#about">Hakkımda</a>
+                <a href="#skills">Yetenekler</a>
+                <a href="#projects">Projeler</a>
+                <a href="#contact">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero Bölümü -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <h1>Veysel Yağdıran</h1>
+            <h2>Developer</h2>
+            <p>Yazılım dünyasında tutkuyla çalışan, yaratıcı ve problem çözme odaklı bir geliştiriciyim.</p>
+            <a href="#contact" class="btn">İletletişime Geç</a>
+        </div>
+    </section>
+
+    <!-- 2. Hakkımda Bölümü -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2>Hakkımda</h2>
+            <p>Kod yazmayı ve yeni teknolojileri öğrenmeyi seven bir geliştirici olarak, kullanıcı deneyimini ön planda tutan, temiz ve verimli çözümler üretmeye odaklanıyorum.</p>
+            <p>HTML, CSS ve C++ dillerinde sağlam bir temele sahibim ve bu yeteneklerimi kullanarak projeleri hayata geçirmekten keyif alıyorum. Sürekli gelişim ve öğrenme benim için esastır.</p>
+        </div>
+    </section>
+
+    <!-- 3. Yetenekler Bölümü -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2>Yetenekler</h2>
+            <div class="skill-cards">
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>Web sitelerinin iskeletini oluşturan temel işaretleme dili. Semantik ve erişilebilir kod yazma becerisi.</p>
+                </div>
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>Web sitelerine stil ve görsel çekicilik katan stil sayfası dili. Responsive tasarım ve modern layout teknikleri.</p>
+                </div>
+                <div class="card">
+                    <h3>C++</h3>
+                    <p>Yüksek performans gerektiren sistemler ve uygulamalar için güçlü bir programlama dili. Temel veri yapıları ve algoritmalar bilgisi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Projeler Bölümü -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h2>Projeler</h2>
+            <div class="project-cards">
+                <!-- Örnek Proje 1 -->
+                <div class="card project-card">
+                    <h3>Kişisel Blog Sitesi</h3>
+                    <p>Kendi yazı ve makalelerimi yayınladığım, sade ve hızlı bir blog platformu.</p>
+                    <p class="tech-stack">Kullanılan Teknolojiler: HTML, CSS</p>
+                </div>
+                <!-- Örnek Proje 2 -->
+                <div class="card project-card">
+                    <h3>Basit Hesap Makinesi Uygulaması</h3>
+                    <p>C++ ile geliştirilmiş, temel aritmetik işlemleri yapabilen konsol tabanlı bir uygulama.</p>
+                    <p class="tech-stack">Kullanılan Teknolojiler: C++</p>
+                </div>
+                <!-- Örnek Proje 3 -->
+                <div class="card project-card">
+                    <h3>Responsive Landing Page</h3>
+                    <p>Farklı cihaz boyutlarına uyum sağlayan, modern ve tek sayfalık bir tanıtım sayfası.</p>
+                    <p class="tech-stack">Kullanılan Teknolojiler: HTML, CSS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. İletişim Bölümü -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2>İletişim</h2>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Adınız:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-posta Adresiniz:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mesajınız:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Gönder</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Veysel Yağdıran. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
